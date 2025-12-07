@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    body {
+        margin: 10px;
+        font-family: Arial, sans-serif;
+    }
+    .container {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+    }
+    header, footer {
+        background-color: #ff1e1e;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        font-size: 20px;
+        font-weight: bold;
+        border-radius: 8px;
+    }
+    .content {
+        display: flex;
+        gap: 20px;
+        margin: 20px 0;
+        flex: 1;
+    }
+    .sidebar1 {
+        background-color: #008000;
+        color: white;
+        padding: 20px;
+        width: 20%;
+        min-width: 150px;
+        font-weight: bold;
+        border-radius: 8px;
+    }
+    .main {
+        background-color: #ffe600;
+        padding: 20px;
+        flex: 1;
+        text-align: justify;
+        border-radius: 8px;
+    }
+    .sidebar2 {
+        background-color: #ff6eb4;
+        color: white;
+        padding: 20px;
+        width: 20%;
+        min-width: 150px;
+        font-weight: bold;
+        border-radius: 8px;
+    }
+    footer {
+        background-color: #0000ff;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+    @media (max-width: 1024px) {
+        .content {
+            flex-direction: column;
+        }
+        .sidebar1, .sidebar2 {
+            width: 100%;
+            min-width: unset;
+            text-align: center;
+        }
+    }
+</style>
+</head>
+<body>
+    <div class="container">
+        <header>Header</header>
+        <div class="content">
+            <div class="sidebar1">Sidebar 1</div>
+            <div class="main">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita modi repellat laboriosam nam id 
+                voluptatibus ea, quaerat accusamus voluptatem, cumque hic, repudiandae laudantium amet earum molestias 
+                neque. Quaerat obcaecati debitis quia at repellendus praesentium dolor ipsum! Asperiores soluta tempora 
+                deleniti inventore id voluptatibus tenetur rem necessitatibus ipsum quia qui illum minus commodi eos 
+                voluptate eaque cumque similique quod quasi. Possimus mollitia nemo placeat soluta perspiciatis perferendis 
+                explicabo temporibus vitae. Adipisci consequuntur saepe, aliquid, cupiditate eligendi cumque quod adipisci 
+                voluptatem velit eum aperiam autem soluta sequi! Asperiores soluta, tempore dolor suscipit enim possimus!
+            </div>
+            <div class="sidebar2">Sidebar 2</div>
+        </div>
+        <footer>Footer</footer>
+    </div>
+</body>
+</html>

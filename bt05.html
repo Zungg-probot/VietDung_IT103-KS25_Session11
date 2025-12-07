@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        body {
+            background: #f0f0f0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            background: #ddd;
+            padding: 20px;
+        }
+
+        .nav, .main, .aside, .col {
+            background: #b44;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        i {
+            display: none;
+        }
+
+        @media (max-width: 767px) {
+            .logo {
+                display: flex;
+                align-items: center;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                color: white;
+            }
+            
+            .nav, .main, .aside {
+                width: 100%;
+            }
+
+            .columns {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .col {
+                width: 100%;
+            }
+        }
+
+        @media (min-width: 768px) and (max-width: 1199px) {
+
+            .logo {
+                display: flex;
+                align-items: center;
+                color: white;
+                gap: 10px;
+            }
+
+            .nav {
+                width: 100%;
+            }
+
+            .main, .aside {
+                width: 100%;
+            }
+
+            .columns {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+
+            .col {
+                width: calc(50% - 5px);
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .logo {
+                display: flex;
+                background-color: transparent;
+                align-items: center;
+                justify-content: space-between;
+                padding: 0;
+            }
+            .nav {
+                width: 90%;
+            }
+
+            .main-aside {
+                display: flex;
+                gap: 10px;
+            }
+
+            .main {
+                width: calc(66.66% - 5px);
+                display: inline-block;
+            }
+
+            .aside {
+                width: calc(33.33% - 5px);
+                display: inline-block;
+            }
+
+            .columns {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+
+            .col {
+                width: calc(33.33% - 7px);
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <header class="logo"><h1>LOGO</h1> </i><nav class="nav">#nav</nav></header>
+        
+        <div class="main-aside">
+            <main class="main">#main</main>
+            <aside class="aside">#aside</aside>
+        </div>
+
+        <div class="columns">
+            <div class="col">.column1</div>
+            <div class="col">.column2</div>
+            <div class="col">.column3</div>
+            <div class="col">.column4</div>
+            <div class="col">.column5</div>
+            <div class="col">.column6</div>
+        </div>
+
+    </div>
+</body>
+</html>
